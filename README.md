@@ -17,6 +17,10 @@ This app showcases professional details, projects, skills, and contact informati
 ### 🏠 Home Page
 ![home_page](images/Home_page.png)
 
+### About Me
+![aboutMe_page](images/About_me.png)
+
+
 ### 📂 Projects Page
 ![project_page](images/project_page1.png)  
 ![project_page](images/project_page2.png)  
